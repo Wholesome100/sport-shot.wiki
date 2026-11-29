@@ -1,0 +1,1 @@
+Most signs point to a Kinematic Character Controller (KCC). Many FPS games use one and it is the surefire way to get movement that feels snappy and responsive without needing to finagle magic numbers to get the physics engine to work properly with a Dynamic Character Controller.
