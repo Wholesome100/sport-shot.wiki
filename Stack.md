@@ -19,7 +19,7 @@ This crate will handle the physics of SportShot. A dynamic character controller 
 
 ### Bevy Enhanced Input
 
-This crate will provide a portable and reusuable input management setup for Laserlight, ideally allowing it to run across a variety of control schemes without issue, and standardizing actions.
+This crate will provide a portable and reusuable input management setup for SportShot, ideally allowing it to run across a variety of control schemes without issue, and standardizing actions.
 
 ### rand
 
