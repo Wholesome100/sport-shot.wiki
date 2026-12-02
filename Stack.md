@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Laserlight will be made with the Bevy game engine, written in Rust.
+SportShot will be made with the Bevy game engine, written in Rust.
 
 For me, this will be the first true game I have made in a while, and to that end I want to make sure:
   - I keep the focus on the core game
@@ -15,7 +15,7 @@ For the game to exist, in its most basic form, I need to be able to move my char
 
 ### Avian3d
 
-This crate will handle the physics of Laserlight. A dynamic character controller will be created using the features of this crate, and will be the main way players interact with the game world.
+This crate will handle the physics of SportShot. A dynamic character controller will be created using the features of this crate, and will be the main way players interact with the game world.
 
 ### Bevy Enhanced Input
 
