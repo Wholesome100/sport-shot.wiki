@@ -13,5 +13,17 @@ The advantage Bevy offers is the ability to script in the same language the engi
     - There are excellent learning resources [here](https://rust-lang.org/learn/)
     - I recommend reading through the Rust book and doing the Rustlings exercises alongside it, with Rust by Example saved as a programming reference.
 
+## Learning with Bevy
+
+As it is a newer engine, Bevy doesn't have the trove of YouTube videos and written tutorials that other engines have. You may ask, "then how am I supposed to learn how to use Bevy?"
+
+1. Start with the [Bevy Quickstart](https://bevy.org/learn/quick-start/introduction/). It documents the basics of the engine and provides enough context to get started.
+2. Bevy offers the [Bevy Examples](https://bevy.org/examples/). These are a variety of common game dev related scenarios written out in Bevy for reference. It is the primary reference for how something should be done in Bevy.
+3. [Docs.rs](https://docs.rs/bevy/latest/bevy/) is another source of information for Bevy. While programming, if you hover over an engine item like a Camera3d, the rust-analyzer will bring up a tooltip containing the auto-generated documentation for the Bevy crate. This can also be accessed online, giving insight into the engine and how to use the various components.
+
+### A couple things to note
+
+- There is a [Bevy Book](https://github.com/bevyengine/bevy-website/tree/main/content/learn/book) under active development in the bevy-website repo. The website is laid out using the Zola SSG, but the information can be accessed in the .md files on GitHub just fine. Do note that the _index.md files might also contain content if a section feels small or incomplete.
+- **bsn!** was introduced in Bevy 0.19, and there is a gap in that some examples use it, while others do not. The bsn macro is simply a layer over the standard ecs command macro, designed to make it easier to build large scenes with less boilerplate. For the purpose of this repo, we are aiming to build our scenes using as much bsn! as possible, as it is cleaner to work with.
 
 
